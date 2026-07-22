@@ -37,6 +37,8 @@ async def probe_screenshot_preview_on_startup() -> None:
     # only offered when it can actually run. Logs the outcome.
     from preview_screenshot import probe_screenshot_preview
 
+import utils.transport
+import utils.session
     await probe_screenshot_preview()
 
 # Configure CORS settings
